@@ -1,61 +1,37 @@
-# SmartPortables - React E-commerce UI
+# SmartPortables Store
 
-A React application implementing an online retailer interface for SmartPortables, modified from the Ottergram React App as per assignment requirements.
+React storefront for SmartPortables hardware, adapted from the Ottergram starter.
 
-## Assignment Requirements Fulfilled
-
-### High-Level Requirements ✅
-- **Modified Ottergram React App**: Successfully transformed the original app into SmartPortables online retailer
-- **Product Categories Implemented**: All 4 required categories with representative products
-  1. ✅ Wearable Technology (Apple Watch Series 9, Samsung Galaxy Watch 6, Fitbit Versa 4)
-  2. ✅ Phones (iPhone 16 Pro Max, Samsung Galaxy S25, Google Pixel 9 Pro)
-  3. ✅ Laptops (MacBook M4 Pro 16", Dell XPS 13, Surface Laptop 5)
-  4. ✅ Voice Assistant (Amazon Echo Dot, Google Nest Hub Max, Apple HomePod mini)
-
-### Technical Implementation ✅
-- **Transform CSS Rule**: Implemented in `Thumbnail.css` with hover effects
-  - Scale transformation on hover (`transform: scale(1.1)`)
-  - Smooth transitions for enhanced user experience
-  - Combined with translateY for lifting effect
-- **React Components**: Modular component architecture
-  - Thumbnail component with interactive features
-  - Product data management with categories
-  - State management for active product selection
-
-### UI Features Implemented ✅
-- **Interactive Thumbnails**: Click to select products with visual feedback
-- **Hover Effects**: Enhanced thumbnails with scaling and shadow effects
-- **Category Organization**: Products grouped by categories in grid layout
-- **Featured Product Display**: Large hero image with product details
-- **Responsive Design**: Mobile-friendly layout
-- **Professional Branding**: SmartPortables brand identity with tagline
+## Features
+- Browse curated wearable, phone, laptop, and voice-assistant products
+- Search, filter by category, and sort by name or price
+- Add items to the cart and adjust quantities inline
+- Launch a cart modal for checkout, with dynamic subtotal updates
+- Open a review modal to scan community feedback or add new reviews
 
 ## Getting Started
-
-1. Install dependencies:
+1. Install dependencies
    ```
    npm install
    ```
-
-2. Start the development server:
+2. Start the dev server
    ```
    npm start
    ```
-
-3. Open [http://localhost:3000](http://localhost:3000) to view the application
+3. Navigate to `http://localhost:3000`
 
 ## Project Structure
-```
-src/
-├── components/
-│   ├── Thumbnail.js       # Interactive thumbnail component
-│   └── Thumbnail.css      # Transform CSS rules and styling
-├── data.js               # Product data and categories
-├── App.js                # Main application component
-└── App.css               # Main application styles
-```
+- `src/App.js`: central state for products, cart, and modals
+- `src/components/`: modular UI (grid, card, cart, checkout, reviews, header)
+- `src/data.js`: static catalog and review seed data
+- `src/utils/productFilters.js`: search, filter, and sort helpers
 
-## Technologies Used
-- React (Functional Components with Hooks)
-- CSS3 (Transform, Transitions, Flexbox, Grid)
-- Modern ES6+ JavaScript
+## Scripts
+- `npm start`: launch the development build with hot reload
+- `npm test`: run Jest and React Testing Library suites (if authored)
+- `npm run build`: create a production bundle in `build/`
+
+## Tech Stack
+- React functional components with hooks
+- Component-scoped CSS modules for styling
+- Plain JavaScript data and utilities (no external state manager)
