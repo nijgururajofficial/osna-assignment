@@ -6,8 +6,7 @@ import { filterAndSortProducts } from '../utils/productFilters';
 
 const ProductManager = ({ 
   cartOperations, 
-  onViewReviews,
-  children 
+  onViewReviews
 }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -39,7 +38,6 @@ const ProductManager = ({
     <>
       <SearchAndFilter {...searchAndFilterProps} />
       <ProductGrid {...productGridProps} />
-      {children && children({ searchAndFilterProps, productGridProps })}
     </>
   );
 };

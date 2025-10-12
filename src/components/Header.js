@@ -1,7 +1,8 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Header.css';
 
-const Header = ({ cartItemCount, onCartClick }) => {
+const Header = ({ cartItemCount }) => {
   return (
     <header className="navbar">
       <div className="nav-container">
@@ -10,12 +11,9 @@ const Header = ({ cartItemCount, onCartClick }) => {
           <span className="tagline">Your Tech, Anywhere</span>
         </div>
         <nav className="nav-menu">
-          <button 
-            className="cart-btn"
-            onClick={onCartClick}
-          >
+          <Link className="cart-btn" to="/cart">
             🛒 Cart ({cartItemCount})
-          </button>
+          </Link>
         </nav>
       </div>
     </header>

@@ -1,33 +1,22 @@
-.reviews-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-  padding: 20px;
+
+.reviews-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
 }
 
-.reviews-modal {
+.reviews-container {
   background: white;
   border-radius: 12px;
-  max-width: 800px;
-  width: 100%;
-  max-height: 90vh;
-  display: flex;
-  flex-direction: column;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
 }
 
 .reviews-header {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
-  padding: 20px 24px;
+  align-items: center;
+  padding: 24px 32px;
   border-bottom: 1px solid #e1e8ed;
 }
 
@@ -48,32 +37,24 @@
   font-size: 0.95rem;
 }
 
-.close-btn {
-  background: none;
-  border: none;
-  font-size: 2rem;
+.reviews-back-btn {
+  background: transparent;
+  border: 2px solid #3498db;
+  color: #3498db;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
-  color: #7f8c8d;
-  padding: 0;
-  width: 40px;
-  height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
   transition: all 0.3s ease;
-  flex-shrink: 0;
 }
 
-.close-btn:hover {
-  background: #f8f9fa;
-  color: #2c3e50;
+.reviews-back-btn:hover {
+  background: #3498db;
+  color: white;
 }
 
 .reviews-content {
-  flex: 1;
-  overflow-y: auto;
-  padding: 24px;
+  padding: 32px;
 }
 
 .reviews-actions {
@@ -268,39 +249,31 @@
 }
 
 @media (max-width: 768px) {
-  .reviews-overlay {
-    padding: 10px;
+  .reviews-page {
+    padding: 20px 12px;
   }
-  
-  .reviews-modal {
-    max-height: 95vh;
-  }
-  
+
   .reviews-header {
-    padding: 16px 20px;
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
+    gap: 16px;
+    padding: 20px 24px;
   }
-  
-  .header-content h2 {
-    font-size: 1.3rem;
-  }
-  
+
   .reviews-content {
-    padding: 20px;
+    padding: 24px;
   }
-  
+
   .add-review-form {
-    padding: 20px;
+    padding: 24px;
   }
-  
+
   .rating-input {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
   }
-  
+
   .review-header {
     flex-direction: column;
     align-items: flex-start;

@@ -61,14 +61,16 @@ const ProductCard = ({ product, cartItems = [], onAddToCart, onUpdateQuantity, o
           )}
         </div>
         
-        <div className="product-reviews-section">
-          <button 
-            className="view-reviews-btn"
-            onClick={() => onViewReviews(product)}
-          >
-            View Reviews ({product.reviews.length})
-          </button>
-        </div>
+        {typeof onViewReviews === 'function' && (
+          <div className="product-reviews-section">
+            <button 
+              className="view-reviews-btn"
+              onClick={() => onViewReviews(product)}
+            >
+              View Reviews ({product.reviews.length})
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );

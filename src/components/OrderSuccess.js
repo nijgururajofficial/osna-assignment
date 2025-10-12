@@ -1,12 +1,9 @@
 import React from 'react';
-import Header from './Header';
 import './OrderSuccess.css';
 
 const OrderSuccess = ({ orderData, onContinueShopping }) => {
   return (
-    <div className="App">
-      <Header cartItemCount={0} onCartClick={() => {}} />
-
+    <div className="order-success-page">
       <main className="main-content">
         <div className="order-success">
           <div className="success-icon">✓</div>

@@ -108,11 +108,10 @@ const Checkout = ({ cartItems, onClose, onOrderComplete }) => {
   };
 
   return (
-    <div className="checkout-overlay">
-      <div className="checkout-modal">
+    <main className="checkout-page">
+      <section className="checkout-container">
         <div className="checkout-header">
           <h2>Checkout</h2>
-          <button className="close-btn" onClick={onClose}>×</button>
         </div>
 
         <div className="checkout-content">
@@ -215,8 +214,8 @@ const Checkout = ({ cartItems, onClose, onOrderComplete }) => {
             {isSubmitting ? 'Processing...' : `Place Order - $${total.toFixed(2)}`}
           </button>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './Reviews.css';
 
-const Reviews = ({ product, onClose, onAddReview }) => {
+const Reviews = ({ product, onAddReview, onBack }) => {
   const [showAddForm, setShowAddForm] = useState(false);
   const [reviewForm, setReviewForm] = useState({
     customerName: '',
@@ -82,8 +82,8 @@ const Reviews = ({ product, onClose, onAddReview }) => {
     : 0;
 
   return (
-    <div className="reviews-overlay">
-      <div className="reviews-modal">
+    <main className="reviews-page">
+      <section className="reviews-container">
         <div className="reviews-header">
           <div className="header-content">
             <h2>Reviews for {product.name}</h2>
@@ -95,7 +95,11 @@ const Reviews = ({ product, onClose, onAddReview }) => {
               </span>
             </div>
           </div>
-          <button className="close-btn" onClick={onClose}>×</button>
+          {onBack && (
+            <button className="reviews-back-btn" onClick={onBack}>
+              Back to Products
+            </button>
+          )}
         </div>
 
         <div className="reviews-content">
@@ -182,8 +186,8 @@ const Reviews = ({ product, onClose, onAddReview }) => {
             )}
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 
